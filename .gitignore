@@ -1,0 +1,6 @@
+config/koneksi.php
+uploads/*
+!uploads/.gitkeep
+!uploads/.htaccess
+.vscode/
+Thumbs.db
